@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Açaí da Clara 🍇</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google Fonts: Playfair Display + DM Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header id="header">
+    <div class="header-inner">
+      <a href="#inicio" class="logo">
+        <span class="logo-icon">🍇</span>
+        <span class="logo-text">Açaí <em>da Clara</em></span>
+      </a>
+      <nav id="nav">
+        <a href="#inicio" class="nav-link active">Início</a>
+        <a href="#cardapio" class="nav-link">Cardápio</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <div class="hero-content reveal">
+      <span class="hero-badge">🍇 Feito com amor e muito açaí</span>
+      <h1 class="hero-title">O melhor açaí<br/><em>da sua região</em></h1>
+      <p class="hero-sub">Cremoso, gelado e recheado de sabor. Peça agora e receba fresquinho!</p>
+      <button class="btn-whatsapp" onclick="abrirWhatsApp('hero')">
+        <svg class="wpp-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.118 1.525 5.847L.057 23.882l6.191-1.448A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.809 9.809 0 01-5.031-1.388l-.36-.214-3.724.871.939-3.619-.236-.374A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+        Pedir agora no WhatsApp
+      </button>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="bowl-wrapper">
+        <div class="bowl">
+          <div class="bowl-content">
+            <span class="topping t1">🍓</span>
+            <span class="topping t2">🍌</span>
+            <span class="topping t3">✨</span>
+            <span class="topping t4">🫐</span>
+          </div>
+          <div class="bowl-emoji">🍇</div>
+        </div>
+        <div class="bowl-shadow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CARDÁPIO ===== -->
+  <section id="cardapio" class="cardapio">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="section-tag">Nosso Cardápio</span>
+        <h2>Escolha o seu <em>favorito</em></h2>
+        <p>Tudo feito na hora, com fruta de qualidade e muita dedicação 💜</p>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Açaís principais -->
+        <div class="card reveal" data-delay="0">
+          <div class="card-emoji">🥣</div>
+          <div class="card-badge">Mais pedido</div>
+          <h3>Açaí 300ml</h3>
+          <p>Porção individual ideal para matar aquela vontade. Cremoso e gelado.</p>
+          <div class="card-footer">
+            <span class="preco">R$ 14,90</span>
+            <button class="btn-pedir" onclick="abrirWhatsApp('Açaí 300ml')">Pedir</button>
+          </div>
+        </div>
+
+        <div class="card reveal" data-delay="1">
+          <div class="card-emoji">🍨</div>
+          <div class="card-badge popular">⭐ Popular</div>
+          <h3>Açaí 500ml</h3>
+          <p>O tamanho certo para um lanche completo. Perfeito para qualquer hora!</p>
+          <div class="card-footer">
+            <span class="preco">R$ 22,90</span>
+            <button class="btn-pedir" onclick="abrirWhatsApp('Açaí 500ml')">Pedir</button>
+          </div>
+        </div>
+
+        <div class="card reveal" data-delay="2">
+          <div class="card-emoji">🍦</div>
+          <div class="card-badge mega">🔥 Mega</div>
+          <h3>Açaí 700ml</h3>
+          <p>Para quem ama muito! O tamanho família que todo mundo adora dividir.</p>
+          <div class="card-footer">
+            <span class="preco">R$ 29,90</span>
+            <button class="btn-pedir" onclick="abrirWhatsApp('Açaí 700ml')">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Adicionais -->
+      <div class="adicionais reveal">
+        <h3>🍬 Adicionais</h3>
+        <div class="adicionais-grid">
+          <div class="adicional-item">
+            <span>Granola</span>
+            <span class="adicional-preco">+ R$ 2,00</span>
+          </div>
+          <div class="adicional-item">
+            <span>Leite Condensado</span>
+            <span class="adicional-preco">+ R$ 2,50</span>
+          </div>
+          <div class="adicional-item">
+            <span>Morango</span>
+            <span class="adicional-preco">+ R$ 3,00</span>
+          </div>
+          <div class="adicional-item">
+            <span>Banana</span>
+            <span class="adicional-preco">+ R$ 2,00</span>
+          </div>
+          <div class="adicional-item">
+            <span>Mel</span>
+            <span class="adicional-preco">+ R$ 2,00</span>
+          </div>
+          <div class="adicional-item">
+            <span>Nutella</span>
+            <span class="adicional-preco">+ R$ 4,00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section id="sobre" class="sobre">
+    <div class="section-inner sobre-inner">
+      <div class="sobre-visual reveal">
+        <div class="sobre-card">
+          <div class="sobre-emoji">💜</div>
+          <div class="sobre-stats">
+            <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Clientes felizes</span></div>
+            <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Açaí natural</span></div>
+            <div class="stat"><span class="stat-num">⭐5.0</span><span class="stat-label">Avaliação</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="sobre-texto reveal">
+        <span class="section-tag">Nossa História</span>
+        <h2>Feito com <em>paixão</em> desde o início</h2>
+        <p>O Açaí da Clara nasceu de uma paixão genuína pela fruta mais amada do Brasil. Clara começou fazendo açaí para os amigos e a família, e o sabor conquistou tanta gente que virou negócio.</p>
+        <p>Trabalhamos apenas com polpa de açaí selecionada, garantindo uma textura cremosa e um sabor autêntico que você não vai encontrar em outro lugar. Cada copo é preparado na hora, com carinho e atenção.</p>
+        <p><strong>Nosso diferencial?</strong> Qualidade sem abrir mão do preço justo. Porque açaí bom deve ser acessível para todo mundo. 💜</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section id="contato" class="contato">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="section-tag">Fale Conosco</span>
+        <h2>Vamos fazer <em>seu pedido?</em></h2>
+        <p>Clique no botão e fale com a gente direto pelo WhatsApp!</p>
+      </div>
+      <div class="contato-box reveal">
+        <button class="btn-whatsapp big" onclick="abrirWhatsApp('contato')">
+          <svg class="wpp-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.118 1.525 5.847L.057 23.882l6.191-1.448A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.809 9.809 0 01-5.031-1.388l-.36-.214-3.724.871.939-3.619-.236-.374A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+          Chamar no WhatsApp
+        </button>
+        <div class="contato-info">
+          <div class="info-item">📍 <span>Sua cidade, seu bairro</span></div>
+          <div class="info-item">📞 <span>(XX) 9XXXX-XXXX</span></div>
+          <div class="info-item">🕐 <span>Seg–Dom: 14h às 22h</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="logo-text">🍇 Açaí <em>da Clara</em></span>
+      <p>© 2025 Açaí da Clara. Todos os direitos reservados.</p>
+      <p class="footer-love">Feito com 💜 e muito açaí</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a class="wpp-float" onclick="abrirWhatsApp('float')" href="#" title="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.118 1.525 5.847L.057 23.882l6.191-1.448A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.809 9.809 0 01-5.031-1.388l-.36-.214-3.724.871.939-3.619-.236-.374A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
